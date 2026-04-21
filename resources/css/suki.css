@@ -1,0 +1,4 @@
+composer global require laravel/installer
+laravel new nama-app
+
+composer create-project laravel/laravel new-project
